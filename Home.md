@@ -1,1 +1,1 @@
-Welcome to the style-guides wiki!
+Here is some resources and comments on styleguides I try to follow
