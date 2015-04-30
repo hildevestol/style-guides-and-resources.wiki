@@ -21,4 +21,5 @@ I currently use [rbenv](https://github.com/sstephenson/rbenv) for managing my ap
   * [Railscast](http://railscasts.com/episodes/245-new-gem-with-bundler?view=asciicast)
 * Command Line Ryby Gem
   * Follow this: http://robdodson.me/how-to-write-a-command-line-ruby-gem/ 
+  * Using rbenv I had to run rbenv rehash to make the command work
 * Reference local gem in Gemfile: `gem "foo", :path => "/path/to/foo"` [Credit](http://stackoverflow.com/questions/4487948/how-can-i-specify-a-local-gem-in-my-gemfile)
