@@ -12,3 +12,11 @@ I currently use [rbenv](https://github.com/sstephenson/rbenv) for managing my ap
 **Todo**
 - [ ] Add install info
 - [ ] Add other relevant info
+
+### Create own gems
+* New Gem with Bundler
+  * `bundle gem your-name-for-gem`
+  *  Do your thing with the gem
+  * `gem build your-name-for-gem.gemspec`
+  * [Railscast](http://railscasts.com/episodes/245-new-gem-with-bundler?view=asciicast)
+* Reference local gem in Gemfile: `gem "foo", :path => "/path/to/foo"` [Credit](http://stackoverflow.com/questions/4487948/how-can-i-specify-a-local-gem-in-my-gemfile)
