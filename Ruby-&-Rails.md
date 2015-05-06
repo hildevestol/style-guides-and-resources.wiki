@@ -17,8 +17,9 @@ I currently use [rbenv](https://github.com/sstephenson/rbenv) for managing my ap
 * New Gem with Bundler
   * `bundle gem your-name-for-gem`
   *  Do your thing with the gem
-  * `gem build your-name-for-gem.gemspec`
+  * `gem build your-name-for-gem.gemspec` of `rake install`
   * [Railscast](http://railscasts.com/episodes/245-new-gem-with-bundler?view=asciicast)
+  * `rake release` to release (tag and push) gem
 * Command Line Ryby Gem
   * Follow this: http://robdodson.me/how-to-write-a-command-line-ruby-gem/ 
   * Using rbenv I had to run rbenv rehash to make the command work
