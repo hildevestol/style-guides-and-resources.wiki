@@ -1,5 +1,17 @@
 Just some small applescripts I have been using lately
 
+### Cheat sheet
+
+Get some syntax info.. Go to script editor, File -> Open Directory -> choose application
+
+````applescript
+(* Check if item present in list *)
+set myList to ["item1", "item2", "item3"]
+if "item2" is in myList
+  say "Found the item"
+end if
+````
+
 ### Open application
 
 ````applescript
