@@ -1,5 +1,9 @@
 ## Some stuff I should check out when I have time
 
+### WebSockets From Scratch
+
+https://blog.pusher.com/websockets-from-scratch/?utm_source=rubyweekly&utm_medium=email
+
 ### Friends Chat
 > Friends is like Slack except P2P, offline friendly and open source. We transmit data over secure channels and authenticate messages. It's made by a group of open source developers who are motivated to make a public chat platform that is easy to use but isn't centrally controlled, and where data is owned by its users.
 
