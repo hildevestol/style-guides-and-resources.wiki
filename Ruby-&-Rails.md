@@ -13,6 +13,9 @@ I currently use [rbenv](https://github.com/sstephenson/rbenv) for managing my ap
 - [ ] Add install info
 - [ ] Add other relevant info
 
+### Check for outdated gems
+* `$ bundle outdated` - lists all outdated gems
+
 ### Create own gems
 * New Gem with Bundler
   * `bundle gem your-name-for-gem`
