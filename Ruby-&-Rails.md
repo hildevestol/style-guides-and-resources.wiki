@@ -19,6 +19,8 @@ I currently use [rbenv](https://github.com/sstephenson/rbenv) for managing my ap
 * Check wich version is used: `$ rbenv local`
 * Change local version: `$ rbenv local 2.0.0-p247`
 
+When installing a new ruby version the bundler might not be installed. To fix just run `$ gem install bundle`
+
 ### Check for outdated gems
 * `$ bundle outdated` - lists all outdated gems
 
