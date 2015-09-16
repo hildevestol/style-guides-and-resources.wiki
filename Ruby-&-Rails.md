@@ -13,6 +13,12 @@ I currently use [rbenv](https://github.com/sstephenson/rbenv) for managing my ap
 - [ ] Add install info
 - [ ] Add other relevant info
 
+### Rbenv
+
+* Install new ruby version: `$ rbenv install 2.0.0-p247`
+* Check wich version is used: `$ rbenv local`
+* Change local version: `$ rbenv local 2.0.0-p247`
+
 ### Check for outdated gems
 * `$ bundle outdated` - lists all outdated gems
 
