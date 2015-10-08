@@ -24,6 +24,11 @@ When installing a new ruby version the bundler might not be installed. To fix ju
 ### Check for outdated gems
 * `$ bundle outdated` - lists all outdated gems
 
+### Check vulnerability of your gems
+https://hakiri.io/facets
+or as gem
+https://github.com/hakirisec/hakiri_toolbelt
+
 ### Create own gems
 * New Gem with Bundler
   * `bundle gem your-name-for-gem`
