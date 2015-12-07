@@ -3,6 +3,10 @@
 
 An awesome tool for checking if you are following the styleguides is [Bbatsov's rubocop gem](https://github.com/bbatsov/rubocop)
 
+## Secret key
+Generate a secret key
+`$ bundle exec rake secret`
+
 ## Gems & bundle
 
 I currently use [rbenv](https://github.com/sstephenson/rbenv) for managing my app’s Ruby environment
