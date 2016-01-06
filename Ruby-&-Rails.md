@@ -50,3 +50,9 @@ https://github.com/hakirisec/hakiri_toolbelt
 
 #### lol_dba
 lol_dba is a small package of rake tasks that scan your application models and displays a list of columns that probably should be indexed. Also, it can generate .sql migration scripts. http://plentz.github.com/lol_dba/
+
+
+## Database
+
+### Views
+https://rietta.com/blog/2013/11/28/rails-and-sql-views-for-a-report/
