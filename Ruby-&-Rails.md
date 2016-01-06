@@ -44,3 +44,9 @@ https://github.com/hakirisec/hakiri_toolbelt
   * Follow this: http://robdodson.me/how-to-write-a-command-line-ruby-gem/ 
   * Using rbenv I had to run rbenv rehash to make the command work
 * Reference local gem in Gemfile: `gem "foo", :path => "/path/to/foo"` [Credit](http://stackoverflow.com/questions/4487948/how-can-i-specify-a-local-gem-in-my-gemfile)
+
+
+### Some nifty gems :smile: 
+
+#### lol_dba
+lol_dba is a small package of rake tasks that scan your application models and displays a list of columns that probably should be indexed. Also, it can generate .sql migration scripts. http://plentz.github.com/lol_dba/
