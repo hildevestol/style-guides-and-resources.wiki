@@ -18,3 +18,9 @@ TODO: Add some basic info
 * heroku pg:backups capture -r staging
 * curl -o staging.dump `heroku pg:backups public-url -r staging`
 * pg_restore --verbose --clean --no-acl --no-owner -h localhost -U Home -d rc-klhd-development staging.dump
+
+#### Copy db from production to stagin
+* make sure there is a copy from the source (if not run `heroku pg:backups capture -r production` or use the webpage for the database)
+* Find the *name* for the backup (go to heroku, click on the PG, go to PG backups and there you will find something like *b101*
+* run `heroku pg:backups restore the-app-name::b101 DATABASE_URL -r staging` (you have to confirm by writing the target app-name)
+* DONE
