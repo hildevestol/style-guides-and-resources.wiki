@@ -16,7 +16,7 @@ TODO: Add some basic info
 
 ##### Example from staging
 * heroku pg:backups capture -r staging
-* curl -o staging.dump `heroku pg:backups public-url -r staging`
+* curl -o staging.dump 'heroku pg:backups public-url -r staging'
 * pg_restore --verbose --clean --no-acl --no-owner -h localhost -U Home -d rc-klhd-development staging.dump
 
 #### Copy db from production to stagin
