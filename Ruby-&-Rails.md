@@ -57,3 +57,7 @@ lol_dba is a small package of rake tasks that scan your application models and d
 ### Views
   * https://rietta.com/blog/2013/11/28/rails-and-sql-views-for-a-report/
   * http://www.sitepoint.com/speed-up-with-materialized-views-on-postgresql-and-rails/
+
+## Rails console tips
+
+* https://pragmaticstudio.com/blog/2014/3/11/console-shortcuts-tips-tricks 
