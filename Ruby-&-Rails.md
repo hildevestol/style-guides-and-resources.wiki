@@ -61,3 +61,22 @@ lol_dba is a small package of rake tasks that scan your application models and d
 ## Rails console tips
 
 * https://pragmaticstudio.com/blog/2014/3/11/console-shortcuts-tips-tricks 
+
+## Problems with gems and El Capitan
+
+**libv8**
+
+gem install libv8 -v '3.16.14.3' -- --with-system-v8
+http://ask.programmershare.com/115_23553781/
+Hvis det er relatert til therubyracer, så uninstall libv8, install therubyracer, intall libv8 with-system-8
+
+**Eventmachine**
+
+Error for eventmachine
+gem install eventmachine -- --with-cppflags="-I/usr/local/opt/openssl/include"
+http://qiita.com/nownabe/items/c62574b63fd55ee31ed6
+
+**pg 0.18.4**
+
+http://stackoverflow.com/questions/33337343/gem-install-pg-not-working-on-mac-el-capitan
+`sudo su` and `env ARCHFLAGS="-arch x86_64" gem install pg -v '0.18.1'`
