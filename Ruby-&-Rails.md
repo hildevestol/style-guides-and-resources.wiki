@@ -79,4 +79,4 @@ http://qiita.com/nownabe/items/c62574b63fd55ee31ed6
 **pg 0.18.4**
 
 http://stackoverflow.com/questions/33337343/gem-install-pg-not-working-on-mac-el-capitan
-`sudo su` and `env ARCHFLAGS="-arch x86_64" gem install pg -v '0.18.1'`
+`sudo su` and `env ARCHFLAGS="-arch x86_64" gem install pg -v '0.18.4'`
