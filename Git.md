@@ -36,3 +36,7 @@ squash 6340aaa Moving license into its own file
 squash ebfd367 Jekyll has become self-aware.
 squash 30e0ccb Changed the tagline in the binary, too.
 ````
+
+## Some nifty helpers
+
+* .gitignore ignored?  =>  http://stackoverflow.com/questions/11451535/gitignore-not-working
