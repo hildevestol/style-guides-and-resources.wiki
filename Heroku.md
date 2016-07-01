@@ -15,14 +15,23 @@ TODO: Add some basic info
 #### Copy db from heroku to your local dev environment
 
 ##### Example from staging
-* heroku pg:backups capture -r staging
-* curl -o staging.dump `heroku pg:backups public-url -r staging`
-* pg_restore --verbose --clean --no-acl --no-owner -h localhost -U Home -d database_name staging.dump
+````
+heroku pg:backups capture -r staging
+````
 
-##### Ubuntu
-* heroku pg:backups capture -r staging
-* curl -o staging.dump `heroku pg:backups public-url -r staging`
-* pg_restore --verbose --clean --no-acl --no-owner -d database_name staging.dump
+````
+curl -o staging.dump `heroku pg:backups public-url -r staging`
+````
+
+OS X
+````
+pg_restore --verbose --clean --no-acl --no-owner -h localhost -U Home -d database_name staging.dump
+````
+
+Ubuntu:
+````
+pg_restore --verbose --clean --no-acl --no-owner -d database_name staging.dump
+````
 
 #### Copy db from production to stagin
 * https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups 
