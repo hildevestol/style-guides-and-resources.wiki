@@ -39,3 +39,15 @@ pg_restore --verbose --clean --no-acl --no-owner -d database_name staging.dump
 * Find the *name* for the backup (go to heroku, click on the PG, go to PG backups and there you will find something like *b101*
 * run `heroku pg:backups restore the-app-name::b101 DATABASE_URL -r staging` (you have to confirm by writing the target app-name)
 * DONE
+
+#### Copy db from local to heroku
+https://devcenter.heroku.com/articles/heroku-postgres-import-export
+
+In order for PG Backups to access and import your dump file you will need to upload it somewhere with an HTTP-accessible URL. We recommend using Amazon S3.
+
+DATABASE_URL represents the HEROKU_POSTGRESQL_COLOR_URL of the database you wish to restore to. You must specify a database configuration variable to restore the database. Be sure to use single quotes around the temporary S3 URL, because it might contain ampersands and other characters that will confuse your shell.
+When you have completed the import process, delete the dump file from its storage location if it’s no longer needed.
+ 
+````
+heroku pg:backups restore 'https://s3.amazonaws.com/me/items/3H0q/mydb.dump' DATABASE_URL
+````
