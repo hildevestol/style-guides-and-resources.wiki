@@ -43,6 +43,11 @@ pg_restore --verbose --clean --no-acl --no-owner -d database_name staging.dump
 #### Copy db from local to heroku
 https://devcenter.heroku.com/articles/heroku-postgres-import-export
 
+##### Capture local db
+````
+pg_dump -Fc --no-acl --no-owner -h localhost local_db_name > wanted_file_name.dump
+````
+
 In order for PG Backups to access and import your dump file you will need to upload it somewhere with an HTTP-accessible URL. We recommend using Amazon S3.
 
 DATABASE_URL represents the HEROKU_POSTGRESQL_COLOR_URL of the database you wish to restore to. You must specify a database configuration variable to restore the database. Be sure to use single quotes around the temporary S3 URL, because it might contain ampersands and other characters that will confuse your shell.
