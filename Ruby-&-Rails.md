@@ -33,6 +33,11 @@ https://hakiri.io/facets
 or as gem
 https://github.com/hakirisec/hakiri_toolbelt
 
+### Use local gem
+http://stackoverflow.com/questions/4487948/how-can-i-specify-a-local-gem-in-my-gemfile
+
+`gem "foo", :path => "/path/to/foo"`
+
 ### Create own gems
 * New Gem with Bundler
   * `bundle gem your-name-for-gem`
