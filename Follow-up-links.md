@@ -1,5 +1,9 @@
 ## Some stuff I should check out when I have time
 
+### Create a landing page with Sinatra, Google Spreadsheets, and Ruby
+
+https://www.twilio.com/blog/2017/03/create-a-landing-page-with-sinatra-google-spreadsheets-and-ruby.html
+
 ### WebSockets From Scratch
 
 https://blog.pusher.com/websockets-from-scratch/?utm_source=rubyweekly&utm_medium=email
