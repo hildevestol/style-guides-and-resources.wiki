@@ -1,5 +1,6 @@
 * [Bbatsov's ruby-style-guide](https://github.com/bbatsov/ruby-style-guide)
 * [Bbatsov's rails-style-guide](https://github.com/bbatsov/rails-style-guide)
+* [Awesome Ruby: Curated List of Ruby Libraries and Tools](http://awesome-ruby.com)
 
 An awesome tool for checking if you are following the styleguides is [Bbatsov's rubocop gem](https://github.com/bbatsov/rubocop)
 
