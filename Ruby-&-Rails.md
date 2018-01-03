@@ -18,6 +18,10 @@ I currently use [rbenv](https://github.com/sstephenson/rbenv) for managing my ap
 - [ ] Add install info
 - [ ] Add other relevant info
 
+### Update gem without updating dependencies
+
+- `bundle update --source gem-name` https://stackoverflow.com/questions/11263150/update-just-one-gem-with-bundler
+
 ### Rbenv
 
 * Install new ruby version: `$ rbenv install 2.0.0-p247`
