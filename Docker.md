@@ -14,6 +14,23 @@ services:
     ports:
       - "5672:5672"
 ```
+
+#### Manage rabbitMQ inside docker containser
+
+##### Enter bash of RabbitMQ container
+
+- `docker ps` => to find id for container
+- `docker exec -it <id> bash`
+
+##### Manage queues
+
+- `rabbitmqctl list_queues` => lists all queues
+- `rabbitmqctl purge_queue queue_name`
+- **RESET EVERY QUEUE** IMPORTANT NOTE: This will delete all users and config.
+  - `rabbitmqctl stop_app`
+  - `rabbitmqctl reset
+  - `rabbitmqctl start_app`
+
 ### Mongodb example
 
 ```yaml
@@ -29,3 +46,4 @@ services:
 ### Access bash
 
 - `docker exec -it <id> bash` (id found by `docker ps`)
+
