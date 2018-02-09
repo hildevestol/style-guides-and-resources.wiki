@@ -28,7 +28,7 @@ services:
 - `rabbitmqctl purge_queue queue_name`
 - **RESET EVERY QUEUE** IMPORTANT NOTE: This will delete all users and config.
   - `rabbitmqctl stop_app`
-  - `rabbitmqctl reset
+  - `rabbitmqctl reset`
   - `rabbitmqctl start_app`
 
 ### Mongodb example
