@@ -51,3 +51,11 @@ Select token and paste in the token there. And voila there is the dashboard.
 
 `kubectl config get-contexts` list your contexts and `kubectl config use-context docker-for-desktop` to switch to using the local Kubernetes context.
 
+## Install Helm
+
+Kubernetes Package Manager. [Helm](https://github.com/helm/helm) is a tool for managing Charts. Charts are pre-configured Kubernetes resources.
+
+- `brew install helm` (https://helm.sh/docs/intro/install/)
+
+
+ 
