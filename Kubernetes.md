@@ -56,6 +56,15 @@ Select token and paste in the token there. And voila there is the dashboard.
 Kubernetes Package Manager. [Helm](https://github.com/helm/helm) is a tool for managing Charts. Charts are pre-configured Kubernetes resources.
 
 - `brew install helm` (https://helm.sh/docs/intro/install/)
+- `helm repo add stable https://kubernetes-charts.storage.googleapis.com/`
 
+### Install Prometheus (monitoring)
 
+https://www.replex.io/blog/kubernetes-in-production-the-ultimate-guide-to-monitoring-resource-metrics
+
+- `kubectl create serviceaccount --namespace kube-system tiller`
+- `kubectl create clusterrolebinding tiller-cluster-rule --clusterrole=cluster-admin --serviceaccount=kube-system:tiller`
+- create namespace monitoring https://kubernetes.io/docs/tasks/administer-cluster/namespaces-walkthrough/#create-new-namespaces
+- `helm install prom-operator stable/prometheus-operator --namespace monitoring`
+- `kubectl port-forward -n monitoring  prometheus-prom-operator-prometheus-o-prometheus-0 9090:9090`
  
