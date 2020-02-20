@@ -15,6 +15,8 @@
 
 # Local Kubernetes
 
+[Nice tutorial, but somewhat outdated](https://medium.com/containers-101/local-kubernetes-for-mac-minikube-vs-docker-desktop-f2789b3cad3a)
+
 ## Install locally (OS X)
 
 NOTE: Assumes Docker is already installed. 
