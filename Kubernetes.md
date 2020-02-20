@@ -25,7 +25,7 @@ NOTE: Assumes Docker is already installed.
 2. Check of "Enable Kubernetes" and "Show system containers (advances)".
 3. Switch context to the local one => `kubectl config use-context docker-for-desktop`
 
-The easiest way to start clean is to disable and then enable the kubernetes in docker. Note: This will also remove the dashboard
+The easiest way to start clean is to reset through Docker settings. Note: This will require adding the dashboard etc. again
 
 ### Install and config the dashboard
 
