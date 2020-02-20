@@ -13,3 +13,39 @@
 - `$ kubectl logs --selector role=backend-service` displays recent logg for all applications with the label `role: backend-service`
 - `$ kubectl logs --selector app=app-name -f` follows log for all applications with the label `app: app-name`
 
+# Local Kubernetes
+
+## Install locally (OS X)
+
+NOTE: Assumes Docker is already installed. 
+
+1. Open preferences in Docker and select Kubernetes
+2. Check of "Enable Kubernetes" and "Show system containers (advances)".
+3. Switch context to the local one => `kubectl config use-context docker-for-desktop`
+
+### Install and config the dashboard
+
+Install/apply the [Kubernetes dashboard](https://github.com/kubernetes/dashboard): At the moment of typing the command was: `kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.0.0-rc5/aio/deploy/recommended.yaml`
+
+To be able to view the dashboard run: `kubectl proxy`
+
+Now we must create a service account. Create a yml file e.g. `dashboard-adminuser.yaml` (ref: https://github.com/kubernetes/dashboard/blob/675f10619dc76c8638894f9ea1f6de3801e75eab/docs/user/access-control/creating-sample-user.md)
+
+```yaml
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: admin-user
+  namespace: kubernetes-dashboard
+```
+
+And then run `kubectl apply -f dashboard-adminuser.yaml`. 
+
+Then `kubectl -n kubernetes-dashboard describe secret $(kubectl -n kubernetes-dashboard get secret | grep admin-user | awk '{print $1}')` to get the token. Copy the token and navigate to the dashboad:  http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
+
+Select token and paste in the token there. And voila there is the dashboard. 
+
+## Switch between contexts
+
+`kubectl config get-contexts` list your contexts and `kubectl config use-context docker-for-desktop` to switch to using the local Kubernetes context.
+
