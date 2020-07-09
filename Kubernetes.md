@@ -4,9 +4,18 @@
 
 ## Get info
 
+### List
+
 - `$ kubectl get pods`: List all pods
 - `$ kubectl get pods -l role=backend-service` list pods with label `role: backend-service`
 - `$ kubectl get services`: List all services
+- `$ kubectl get jobs`: List all jobs
+- `$ kubectl get cronjob`: List all cron jobs
+
+### Describe
+
+- `$ describe pod [pod name]`
+- `$ describe cronjob [cronjob name]`
 
 ## Tailing logs
 
