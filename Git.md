@@ -5,6 +5,16 @@ Other commands I don't always remember and have to look up:
 * `git push -u` Push with upstream
 * `git remote rename origin destination` Rename remote
 
+It is possible to have **multiple .gitconfigs**. You can use `includeif` in `.gitconfig` and then create multiple other files that is included based on a path of a project
+
+```
+[includeIf "gitdir:~/personal/"]
+  path = ~/.gitconfig-personal
+[includeIf "gitdir:~/work/"]
+  path = ~/.gitconfig-work
+```
+
+se more at https://www.freecodecamp.org/news/how-to-handle-multiple-git-configurations-in-one-machine/
 
 ## Rebase
 Ok, I know there is a big debate going on about rebase.. but sometimes rebase makes sense!
