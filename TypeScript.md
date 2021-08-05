@@ -15,3 +15,4 @@
 
 - "files.insertFinalNewline": true
 - "javascript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets": true
+- "files.trimFinalNewlines": true
