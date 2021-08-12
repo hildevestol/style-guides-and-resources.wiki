@@ -10,6 +10,7 @@
 # Extensions I use
 
 - [Markdown Preview Github Styling](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-preview-github-styles)
+- [ENV](https://marketplace.visualstudio.com/items?itemName=IronGeek.vscode-env)
 
 # Settings I change
 
