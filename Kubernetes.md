@@ -22,6 +22,10 @@
 - `$ kubectl logs --selector role=backend-service` displays recent logg for all applications with the label `role: backend-service`
 - `$ kubectl logs --selector app=app-name -f` follows log for all applications with the label `app: app-name`
 
+## Exec into container
+
+- `$ kubectl exec -it pod-name bash`
+
 # Local Kubernetes
 
 [Nice tutorial, but somewhat outdated](https://medium.com/containers-101/local-kubernetes-for-mac-minikube-vs-docker-desktop-f2789b3cad3a)
