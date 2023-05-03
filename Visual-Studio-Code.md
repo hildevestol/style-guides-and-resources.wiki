@@ -20,3 +20,5 @@
 - "javascript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets": true
 - "files.trimFinalNewlines": true
 - "files.trimTrailingWhitespace": true
+- "workbench.tree.indent": 20
+- "editor.tabSize": 2
